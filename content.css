@@ -1,0 +1,13 @@
+.xcg-btn {
+  position: absolute; top: 8px; right: 8px; z-index: 50;
+  width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(15, 20, 25, .75); color: #fff; cursor: pointer;
+  opacity: .85; transition: opacity .15s, background .15s, transform .15s;
+}
+.xcg-btn:hover { opacity: 1; background: #1d9bf0; transform: scale(1.08); }
+.xcg-btn.gif:hover { background: #7856ff; }
+.xcg-btn.busy { cursor: progress; animation: xcg-pulse 1s ease-in-out infinite; }
+@keyframes xcg-pulse { 50% { opacity: .4; } }
+.xcg-btn.ok { background: #00ba7c; }
+.xcg-btn.fail { background: #f4212e; }
