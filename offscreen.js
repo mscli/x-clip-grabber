@@ -1,3 +1,4 @@
+// Clip Grabber for X: offscreen GIF encoder.
 // Hidden page that turns X's GIF MP4s into real .gif files.
 import { GIFEncoder, quantize, applyPalette } from './gifenc.js';
 

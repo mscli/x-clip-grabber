@@ -1,3 +1,4 @@
+// Clip Grabber for X: background service worker.
 // Does the actual download. If the page didn't give us a link, asks X's public embed API.
 async function lookup(id) {
   const token = ((Number(id) / 1e15) * Math.PI).toString(36).replace(/(0+|\.)/g, '');
